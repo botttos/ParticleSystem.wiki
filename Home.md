@@ -1,6 +1,10 @@
 # Particle System
-A Particle System developed by [Alexis Cosano](https://github.com/AlexisCosano) and [Francisco Ruiz](https://github.com/botttos).
-This code is under the [MIT License](https://opensource.org/licenses/MIT).
+This project has been created as a product of a college term imparted at the CITM, UPC. We have created a particle system that lets the user create Particle Emitter components, move them freely around a scene, adding textures to the particles and tweaking them playing with the values found on the inspector (life time, speed over time...) to tweak them as desired. This Particle System has been developed by:
+[Alexis Cosano](https://github.com/AlexisCosano)
+- ![Alexis](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAgpAAAAJDhhMDBhNTMzLTBjZWYtNDNiYi1iMTllLWM0Y2VlOTI0ZTRjMA.jpg)
+
+[Francisco Ruiz](https://github.com/botttos).
+- ![Fran](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAcKAAAAJGJjZTA4MzRjLTA4MzktNDkzMC04ZTZjLTM1OTdhMjY2ZDIyMg.jpg)
 
 We have used as a base the [Fiesta Engine](https://github.com/Code0100Food/3DEngine), developed by [Eric Solà](https://github.com/HeladodePistacho) and [Ferran Martín](https://github.com/ferranmartinvila).
 *The Fiesta Engine is under the MIT license.*
