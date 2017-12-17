@@ -3,7 +3,7 @@ This project has been created as a product of a college term imparted at the CIT
 - [Alexis Cosano](https://github.com/AlexisCosano)
 ![Alexis](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAgpAAAAJDhhMDBhNTMzLTBjZWYtNDNiYi1iMTllLWM0Y2VlOTI0ZTRjMA.jpg)
 
-- [Francisco Ruiz](https://github.com/botttos).
+- [Francisco Ruiz](https://github.com/botttos)
 ![Fran](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAcKAAAAJGJjZTA4MzRjLTA4MzktNDkzMC04ZTZjLTM1OTdhMjY2ZDIyMg.jpg)
 
 Here's the link to the Particle System project's [repository](https://github.com/botttos/ParticleSystem) and a link to get the [latest release](https://github.com/botttos/ParticleSystem/releases).
